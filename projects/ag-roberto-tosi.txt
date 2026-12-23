@@ -1,0 +1,19 @@
+Instrument Sans|delete
+"Instrument Sans"|delete
+InstrumentSans|delete
+"InstrumentSans"|delete
+'InstrumentSans'|delete
+var(--Bej, #B59B70)|var(--accent)
+#B59B70|var(--accent)
+var(--Bluegray-400, #878DA4)|var(--contrast)
+#878DA4|var(--contrast)
+var(--Bluegray-800, #252D4B)|var(--bg)
+#252D4B|var(--bg)
+var(--Bluegray-700, #333C5C)|var(--line)
+#333C5C|var(--line)
+rgba(64, 75, 116, 0.80)|var(--card)
+var(--Gray-300, #D1DDE3)|var(--text-color)
+#D1DDE3|var(--text-color)
+var(--White, #FFF)|#fff
+#FFFFFF|#fff
+#FFF|#fff

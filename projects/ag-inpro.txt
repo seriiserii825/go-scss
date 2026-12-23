@@ -1,0 +1,12 @@
+Poppins|delete
+#007DA3|var(--accent)
+#006A8A|var(--accent-dark)
+#0090BD|var(--accent-light)
+#7C949B|var(--contrast)
+#191A1B|var(--text-color)
+#F2F2F1|var(--light)
+#828283|var(--grey)
+#444649|var(--grey-dark)
+#B7B7B7|var(--grey-light)
+#FFFFFF|#fff
+#FFF|#fff
